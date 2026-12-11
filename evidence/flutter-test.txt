@@ -1,0 +1,13 @@
+00:00 +0: loading C:/Users/msl/Documents/Codex/2026-12-11/lab-l4-navigation-requirement-pi-2/work/lab04_navigation/test/widget_test.dart
+00:00 +0: Start: Home shows "Lab L4" and the sample task
+00:00 +1: Normal: + then "Lab report" then Enter adds an Open row
+00:01 +2: Boundary: only spaces then Enter stays on Add, adds nothing
+00:01 +3: Failure: back arrow with nothing typed leaves list unchanged
+00:01 +4: Normal: tap a row then Mark done shows Done
+Detail: initState
+Detail: dispose
+00:01 +5: Failure: back from Detail leaves the task Open
+Detail: initState
+Detail: dispose
+00:01 +6: Lifecycle: log reads initState, paused, dispose
+00:02 +7: All tests passed!

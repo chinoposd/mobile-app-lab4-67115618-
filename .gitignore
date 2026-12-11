@@ -1,0 +1,13 @@
+/.dart_tool/
+/build/
+/android/
+/ios/
+/web/
+/windows/
+/linux/
+/macos/
+/.idea/
+*.iml
+/pubspec.lock
+/.metadata
+/answers_template.md
